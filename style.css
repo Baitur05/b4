@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 30px;
+}
+.block{
+    border: 5px solid red;
+    color: white;
+    display: flex;
+    /* flex-direction: row-reverse; */
+    justify-content: center;
+    gap:40px;
+}
+.block1, .block2, .block3{
+    border: 1px solid black;
+    font-weight: 700;
+    font-size: 24px;
+    padding: 20px;
+}
+.block1{
+    background: green;
+}
+.block2{
+    background: blue;
+}
+.block3{
+    background: yellow;
+}
